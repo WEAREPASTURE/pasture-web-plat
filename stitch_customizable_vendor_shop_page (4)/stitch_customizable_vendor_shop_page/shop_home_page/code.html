@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pasture - A Marketplace for Small Businesses</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f58abf",
+                        "background-light": "#f8f6f7",
+                        "background-dark": "#221019",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative w-full group/design-root overflow-x-hidden">
+<div class="layout-container flex flex-col h-full">
+<!-- Hero Section -->
+<div class="px-4 md:px-10 lg:px-40 py-5 bg-[#e6f2e9] dark:bg-[#1a2e23]">
+<div class="layout-content-container flex flex-col max-w-7xl mx-auto">
+<div class="container mx-auto">
+<div class="p-4">
+<div class="flex min-h-[480px] flex-col gap-8 items-center justify-center text-center p-4" data-alt="Animated illustration of a pasture with smiling sheep and buzzing bees.">
+<div class="flex flex-col gap-4">
+<h1 class="text-[#3c5242] dark:text-[#d3e0d8] text-5xl md:text-6xl font-black leading-tight tracking-[-0.033em]">
+                                        Good Things Grow Here
+                                    </h1>
+<h2 class="text-[#5f7a69] dark:text-[#a6b9af] text-base md:text-lg font-normal leading-normal">
+                                        A marketplace built for small businesses, by small businesses.
+                                    </h2>
+</div>
+<div class="flex flex-wrap gap-4 justify-center">
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-[#f58ac0] text-white text-base font-bold leading-normal tracking-[0.015em] transition-transform hover:scale-105">
+<span class="truncate">Shop Now</span>
+</button>
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-[#fde8f1] text-[#9a4c73] text-base font-bold leading-normal tracking-[0.015em] transition-transform hover:scale-105">
+<span class="truncate">Become a Seller</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Shops Section -->
+<div class="px-4 md:px-10 lg:px-40 py-10 bg-background-light dark:bg-background-dark">
+<div class="layout-content-container flex flex-col max-w-7xl mx-auto">
+<h2 class="text-[#3c5242] dark:text-[#d3e0d8] text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-6 pt-5 text-center">Meet Our Makers</h2>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-8 mx-auto">
+<div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-52 pt-4 transition-transform hover:scale-105">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-40 h-40" data-alt="Logo for Cozy Creations" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZAyAGPp_c0DzDjByGgDXgCWfN5-QsVFe2MtiPOuicvw-r9xgqhQtw0WVHVTJUzNlknUKUG9vl3RVPZeQ6DXuSlWLQNVbRHjqDjyvzX_vnaIRZZvHQsj8EIoFz_EHzHVasxByMYRdl4II0DEDRLlpvcJKpTmEz9X6WlXf0u8eAs9E18-h-tj5FX6xcWF7SKUQotq6S-w0YNmRtfuF7z7ckjIuT2dIJB1bDucp60gzcVDxu7Xz9NuHHtbFs1I-VHa1sH0viY3bncLk");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-lg font-medium leading-normal">Cozy Creations</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">Handmade knitwear</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-52 pt-4 transition-transform hover:scale-105">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-40 h-40" data-alt="Logo for The Little Pottery" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDeqDLYAr3ZOCTnhCuZsA8C2YaKVc2KiIJ4DOy3iPJ5_v0yxmvkT6YZRZCEQBwI-3T_RGhPLHmfZ6kGcxIqC3yYNhRCto9rurdcZ9B3aUcaZCO27upUtcQINkZ23hUyxxYK5ybWIDkw29e1y3hxHACNAgnuD4nFXcJxppmaAVVLWCIFPjpSUiodJlQzi6PxSyoIwct7uOPVkS_tru54jLTNag1wWO0FI-8B3bco6G5UGwaRfWEFD2-sqpee7j5t3VO9WwlQe46kXgg");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-lg font-medium leading-normal">The Little Pottery</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">Unique ceramic goods</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-52 pt-4 transition-transform hover:scale-105">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-40 h-40" data-alt="Logo for The Artful Nook" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALW99BIPsoY19D07BrGB8zwtCv9I6uQzwPTtlmRRNJKS7x-sj1pyCn-m7zU23zVqztNvtAcsg1r9xJ7c5QRJfoEzUvedIj2CNDlqYoiEy7vj4CdGxwLB604nunswht1JKhePvbbYR5IAUC9J1MDbtJlZrc7Br82bl4KbM6Mn_VDumilk-iB_6Jm8GM6KbpwmNuhzwxmGuxG8paexKs8iG5VMLTLjnn2Pl9nIaSECl9rOiAWi8i8rIyTRhfvSWYdUYEbr7aGzbvCYA");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-lg font-medium leading-normal">The Artful Nook</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">Custom illustrations</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-52 pt-4 transition-transform hover:scale-105">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-40 h-40" data-alt="Logo for Scented Serenity" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAaGEAkKdWGIOyWirl9sicZn3OdXSPEgfnu6xkYbOBNdVlII7thlE52JSqBanN-naJQmF40I7H2wSzjLRsyeTR5SwDnfpFsgQrMdVIHiGUNbuLC2TW96BMTa5K7hFjmQLZjPmZ5xZiAchiYmPRy7NQuQJGW1IcRPI0hHIK-Mr84JGwl11bv6AB8k1G7cJ9T9IH8UD08iM-zADCZKiyVk0bFGohCbSfDhX7bLphaQvyDl4D2KLbUz9-FWqrJMFCyG7AiZbM9cW4GpS4");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-lg font-medium leading-normal">Scented Serenity</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">Artisanal candles</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- "Why Pasture?" Section -->
+<div class="px-4 md:px-10 lg:px-40 py-16 bg-[#fef8f0] dark:bg-[#2b241c]">
+<div class="layout-content-container flex flex-col max-w-7xl mx-auto">
+<h2 class="text-[#3c5242] dark:text-[#d3e0d8] text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-12 pt-5 text-center">Why Pasture?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center justify-center w-20 h-20 rounded-full bg-[#fce4ec] dark:bg-[#4d323c]">
+<span class="material-symbols-outlined text-4xl text-[#9a4c73]">favorite</span>
+</div>
+<h3 class="text-xl font-bold text-[#3c5242] dark:text-[#d3e0d8]">Support Small</h3>
+<p class="text-[#5f7a69] dark:text-[#a6b9af]">Every purchase directly supports a passionate creator and their small business dreams.</p>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center justify-center w-20 h-20 rounded-full bg-[#e3f2fd] dark:bg-[#2e3b48]">
+<span class="material-symbols-outlined text-4xl text-[#5c7ca5]">local_florist</span>
+</div>
+<h3 class="text-xl font-bold text-[#3c5242] dark:text-[#d3e0d8]">Unique Finds</h3>
+<p class="text-[#5f7a69] dark:text-[#a6b9af]">Discover one-of-a-kind, handcrafted goods you won't find anywhere else.</p>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center justify-center w-20 h-20 rounded-full bg-[#fff8e1] dark:bg-[#4d4429]">
+<span class="material-symbols-outlined text-4xl text-[#b4903c]">savings</span>
+</div>
+<h3 class="text-xl font-bold text-[#3c5242] dark:text-[#d3e0d8]">Fair for All</h3>
+<p class="text-[#5f7a69] dark:text-[#a6b9af]">We're committed to fair pricing and transparent practices for both buyers and sellers.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Products Section -->
+<div class="px-4 md:px-10 lg:px-40 py-10 bg-background-light dark:bg-background-dark">
+<div class="layout-content-container flex flex-col max-w-7xl mx-auto">
+<h2 class="text-[#3c5242] dark:text-[#d3e0d8] text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-6 pt-5 text-center">Fresh Picks from the Pasture</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 p-4">
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden transform transition-transform duration-300 group-hover:scale-105" data-alt="A cozy, hand-knit scarf in a pastel pink color." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9B9i93NmeYkBYqP5k23_u4RvkAUwrUUjxpbhktzKYaJaHKsjf1ROYIiXfTxOajUXSU9BEbp3s9v2r2veujDT-J3VJ6Lz2g4mwiGDfKQieOp3NDG6LYnw0ThdiyZVS0reAXEAbAZ86oqHurO9lYlqc7s9uKQxaixet0t5zgB86F9FVs9MjEVc753Fkv82QOlf0oZASoTkMvjJ1C0zkZOkMGZ2eYVMoj7HKeEBXWwKMRUHDXwfhjMeW3uIkffXqPwXTKPSmQlPaOic");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-base font-medium leading-normal">Hand-Knit Scarf</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">$45.00</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">Cozy Creations</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden transform transition-transform duration-300 group-hover:scale-105" data-alt="A handmade ceramic mug with a light blue glaze." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8904J9G6rH0qZQRx3OWjH9KY5MLWpJ9D6_nXJgGDcYutBNEEqQoaUoBhJQRDzdf0Wf00aJV724iPoF6tRFOtIL5W5pbycaSj13kGmmJrhND4Lp5o6cQeQWb3vfQGR-KYWl_ALaD9CxJTIwzZlsTMkwJeNnge2xwDBWNIcgzgGJNMyVAkG6s9YSy5TWvJm6gRichmw9asj5qKMcaE3s-lyz-8rLbjO3p7mnpgLrRGzp4WzmdhCPjg1H8Veon-1PcVadUNtEIMD0EE");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-base font-medium leading-normal">Ceramic Mug</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">$25.00</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">The Little Pottery</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden transform transition-transform duration-300 group-hover:scale-105" data-alt="A colorful art print with a whimsical nature scene." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGuuLp9jRWqf7OCFvt_3SBKImMm95Eq--toLUjGfZTfPO4jjmZE_JpfhXCg3RMCnDBHhqdCB4AeuOBfrQ5ryyRfi62u7OOnGqXPEqjbfVBk5dW0yrtAkccPOMnlxrCsyAkYhWVUhs-F0kl1xpg34ISmDpDBj4VNAghq1CJ1KC66CvMU9rrPuZI0HKqsUa62dIoS6zzyXWzRGoOC4mir1DeHkQ1eHv9dauCsrSUB6P10_yYxnVCjfAJV5GBZhrpb7dzVUjONr_vX88");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-base font-medium leading-normal">Art Print</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">$15.00</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">The Artful Nook</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden transform transition-transform duration-300 group-hover:scale-105" data-alt="A lavender-scented soy candle in a glass jar." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBo68Tn2JztRsH8rufZIjIRDCbmXoPLwVZD7_cVH3vGpdrNV9StCXBCRUx-ZnjHEZRXNYhuvZm0mktnViD67lZIhJJz7wbypdf70fs-fvJlORSi9HTBaTuHSS8KqtjRRz3p_zH5nS_Gza6H_UeVrPt7XUsEX0wiNkOSJl-sZSGi3OOZJOOvXCH58T7MlZolJ0Y_DwR6D5lT4-IqaRaclzSO-XDvXFjvIygmX3Y9cg5TFR3zqUhaz6nUQW6MS8GdoNmmx6qYggKdgEI");'></div>
+<div>
+<p class="text-[#3c5242] dark:text-[#d3e0d8] text-base font-medium leading-normal">Soy Candle</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">$20.00</p>
+<p class="text-[#7c9a87] dark:text-[#a6b9af] text-sm font-normal leading-normal">Scented Serenity</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-[#e6f2e9] dark:bg-[#1a2e23] px-4 md:px-10 lg:px-40 py-10">
+<div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-[#5f7a69] dark:text-[#a6b9af]">
+<div>
+<h4 class="font-bold text-[#3c5242] dark:text-[#d3e0d8] mb-4">Pasture</h4>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">About Us</a>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Contact</a>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Careers</a>
+</div>
+<div>
+<h4 class="font-bold text-[#3c5242] dark:text-[#d3e0d8] mb-4">For Buyers</h4>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Buyer FAQ</a>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Terms of Service</a>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Privacy Policy</a>
+</div>
+<div>
+<h4 class="font-bold text-[#3c5242] dark:text-[#d3e0d8] mb-4">For Sellers</h4>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Seller Information</a>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Seller Handbook</a>
+<a class="block mb-2 hover:text-[#3c5242] dark:hover:text-white" href="#">Seller FAQ</a>
+</div>
+<div>
+<h4 class="font-bold text-[#3c5242] dark:text-[#d3e0d8] mb-4">Follow Us</h4>
+<div class="flex space-x-4">
+<a class="text-[#5f7a69] dark:text-[#a6b9af] hover:text-[#3c5242] dark:hover:text-white" href="#"><svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg></a>
+<a class="text-[#5f7a69] dark:text-[#a6b9af] hover:text-[#3c5242] dark:hover:text-white" href="#"><svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg></a>
+<a class="text-[#5f7a69] dark:text-[#a6b9af] hover:text-[#3c5242] dark:hover:text-white" href="#"><svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.345 2.525c.636-.247 1.363-.416 2.427-.465C9.797 2.013 10.145 2 12.315 2zm-1.002 6.363a4.734 4.734 0 100 9.468 4.734 4.734 0 000-9.468zm-6.28 2.09a1.713 1.713 0 11-3.426 0 1.713 1.713 0 013.426 0z" fill-rule="evenodd"></path></svg></a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

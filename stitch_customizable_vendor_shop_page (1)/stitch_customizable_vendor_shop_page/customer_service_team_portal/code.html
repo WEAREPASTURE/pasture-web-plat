@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pasture Customer Service</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&amp;family=Nunito:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#A2D9CE",
+            "secondary": "#FADADD",
+            "accent": "#FFFDCB",
+            "text-color": "#3E3E3E",
+            "background-light": "#FEFBF6",
+            "background-dark": "#2a2a2a",
+          },
+          fontFamily: {
+            "display": ["Kalam", "sans-serif"],
+            "body": ["Nunito", "sans-serif"],
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      font-family: 'Nunito', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Kalam', cursive;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-body">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-col flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-secondary dark:border-secondary/20 px-6 py-3 bg-background-light dark:bg-background-dark fixed top-0 left-0 right-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-text-color dark:text-background-light">
+<span class="material-symbols-outlined text-4xl text-primary">grass</span>
+<h2 class="text-2xl font-bold tracking-tight">Pasture</h2>
+</div>
+</div>
+<div class="flex flex-1 justify-end items-center gap-6">
+<label class="flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-full h-full">
+<span class="material-symbols-outlined text-text-color/70 dark:text-background-light/70 flex items-center justify-center pl-4 bg-primary/20 rounded-l-full">search</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-full text-text-color dark:text-background-light focus:outline-0 focus:ring-0 border-none bg-primary/20 focus:border-none h-full placeholder:text-text-color/70 dark:placeholder:text-background-light/70 px-4 text-base font-normal" placeholder="Search..." value=""/>
+</div>
+</label>
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Agent profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4itFvSW0cFlgmOSCAMSY58GojY7_oyV1LbE0cretwQeGgRz6GlK-wcebgMf9ml_f5fi-ArtrPVuQkCg1HyKoFdrQgdsyuUFREgjjSkeafPDmttcFoeeF7MPa-QL0sShjuKLKAj_PguufVe4IA4i1lsHHeMMDyF5Q6R6NqEww01w2BKJj1I_qcdPu7ODYTi2Ce4xUJlRt-fEwCVTQ6YEsVPtSwm_Cno8v2WA5DaQlrNomjw5W2dI9Vku8x6NCDaRR1N-JCN81ZVHg");'></div>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-background-light dark:border-background-dark"></div>
+</div>
+</div>
+</header>
+<div class="flex pt-16 h-full min-h-screen">
+<aside class="w-64 flex-shrink-0 bg-background-light dark:bg-background-dark border-r border-secondary dark:border-secondary/20 p-4 flex flex-col justify-between">
+<div class="flex flex-col gap-8">
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-full text-text-color dark:text-background-light hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="font-bold">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-full text-text-color dark:text-background-light bg-primary/30" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<p class="font-bold">Tickets</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-full text-text-color dark:text-background-light hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">people</span>
+<p class="font-bold">Customers</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-full text-text-color dark:text-background-light hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<p class="font-bold">Vendors</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-full text-text-color dark:text-background-light hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="font-bold">Reports</p>
+</a>
+</nav>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-text-color text-base font-bold tracking-wider hover:bg-primary/80 transition-colors">
+<span class="truncate">New Ticket</span>
+</button>
+</div>
+</aside>
+<main class="flex-1 grid grid-cols-1 lg:grid-cols-3 gap-4 p-4">
+<div class="lg:col-span-2 flex flex-col gap-4">
+<div class="flex flex-col gap-4 p-4 rounded-lg bg-white dark:bg-background-dark/50 shadow-sm">
+<h1 class="text-2xl text-text-color dark:text-background-light">Tickets</h1>
+<div class="flex gap-3 overflow-x-auto pb-2">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/30 px-4">
+<p class="text-text-color dark:text-background-light text-sm font-medium">All</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-secondary/60 dark:bg-secondary/40 px-4">
+<p class="text-text-color dark:text-background-light text-sm font-medium">New</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-secondary/60 dark:bg-secondary/40 px-4">
+<p class="text-text-color dark:text-background-light text-sm font-medium">Open</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-secondary/60 dark:bg-secondary/40 px-4">
+<p class="text-text-color dark:text-background-light text-sm font-medium">Pending</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-secondary/60 dark:bg-secondary/40 px-4">
+<p class="text-text-color dark:text-background-light text-sm font-medium">Resolved</p>
+</div>
+</div>
+<div class="overflow-hidden rounded-lg border border-secondary dark:border-secondary/20">
+<table class="w-full">
+<thead>
+<tr class="bg-primary/10 dark:bg-primary/5">
+<th class="px-4 py-3 text-left text-text-color dark:text-background-light text-sm font-bold">Ticket ID</th>
+<th class="px-4 py-3 text-left text-text-color dark:text-background-light text-sm font-bold">Subject</th>
+<th class="px-4 py-3 text-left text-text-color dark:text-background-light text-sm font-bold">Customer</th>
+<th class="px-4 py-3 text-left text-text-color dark:text-background-light text-sm font-bold">Status</th>
+<th class="px-4 py-3 text-left text-text-color dark:text-background-light text-sm font-bold">Priority</th>
+<th class="px-4 py-3 text-left text-text-color dark:text-background-light text-sm font-bold">Agent</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-secondary dark:divide-secondary/20">
+<tr class="hover:bg-primary/10 dark:hover:bg-primary/5 cursor-pointer">
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">#789123</td>
+<td class="px-4 py-3 text-text-color dark:text-background-light text-sm font-semibold">Unable to track my order</td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">John Doe</td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-blue-800 bg-blue-100">New</span></td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-red-800 bg-red-100">High</span></td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">Jane Smith</td>
+</tr>
+<tr class="bg-primary/10 dark:bg-primary/5">
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">#789124</td>
+<td class="px-4 py-3 text-text-color dark:text-background-light text-sm font-semibold">Question about a product</td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">Emily Carter</td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-yellow-800 bg-yellow-100">Open</span></td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-yellow-800 bg-accent/80">Medium</span></td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">David Lee</td>
+</tr>
+<tr>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">#789125</td>
+<td class="px-4 py-3 text-text-color dark:text-background-light text-sm font-semibold">Vendor application inquiry</td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">Michael Chen</td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-gray-800 bg-gray-100">Pending</span></td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-green-800 bg-green-100">Low</span></td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">Sarah Jones</td>
+</tr>
+<tr class="hover:bg-primary/10 dark:hover:bg-primary/5 cursor-pointer">
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">#789126</td>
+<td class="px-4 py-3 text-text-color dark:text-background-light text-sm font-semibold">Requesting a refund</td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">William Brown</td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-green-800 bg-green-100">Resolved</span></td>
+<td class="px-4 py-3"><span class="rounded-full px-3 py-1 text-xs font-semibold text-red-800 bg-red-100">High</span></td>
+<td class="px-4 py-3 text-text-color/80 dark:text-background-light/80 text-sm">Jane Smith</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-4 rounded-lg bg-white dark:bg-background-dark/50 shadow-sm">
+<div class="border-b border-secondary dark:border-secondary/20 pb-4">
+<h2 class="text-xl text-text-color dark:text-background-light font-bold">Unable to track my order <span class="text-text-color/60 dark:text-background-light/60">#789124</span></h2>
+<div class="flex items-center gap-2 mt-1">
+<span class="rounded-full px-3 py-1 text-xs font-semibold text-yellow-800 bg-yellow-100">Open</span>
+<select class="form-select text-xs rounded-full border-none bg-primary/20 text-text-color dark:text-background-light font-semibold focus:ring-0">
+<option>Open</option>
+<option>Pending</option>
+<option>Resolved</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-4 max-h-[40vh] overflow-y-auto pr-2">
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0" data-alt="John Doe profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAY1u49VhDeVP8t5sKoKBZJV3aMWwUOMPw-l-GVNq0c-K4nddPrXoTfWccvJamc1VXidIVgoE6B5cILCg4hQK67RpDhmnG9U4cro4i4qblLWEHxX2Kbv_uXILz5zaeSUkrK4XDdIIGnmui_-tcH6u3DawsNn8QyQYIrPr2ZYcwMRnTaSkXXFJ2TMLVzEX_R99e01JnxUuAg5W9mxRX-XSpqbJZ8onFcR07DjeQITUVJxZ-I4N6LXzE7s-nFdvulqzurWE5e2xefoT0");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<p class="text-text-color/80 dark:text-background-light/80 text-sm font-semibold">John Doe</p>
+<p class="text-base font-normal flex max-w-md rounded-lg px-4 py-3 bg-secondary/40 dark:bg-secondary/20 text-text-color dark:text-background-light">Hi, I'm having trouble tracking my order. The tracking number provided doesn't seem to be working. Can you please help me with this?</p>
+</div>
+</div>
+<div class="flex items-end gap-3 flex-row-reverse">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0" data-alt="Agent profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDh_6LZsU_jE9gbdhCxjAr_SXGwhKs7py-rB1-tUoBhE2zX-uYJQGvdnZ8Nt_QsTx7zGLUQ55zlTHh5z4df1A8fp68eUQuNq2AbMUTveKjFI_dKBKei_CHZfxS4eXTjipJ-13Zxo7CwRWNKYJjY_wDRva7jT1FMDqfCLFQqci8bbg_GIHyuUNFCvFGXYIu2sP3sSM3HjxIsmriZ5npt-fW3gIi_0xjE8ZaQaJZX8fHDeMWp62kIwT6rbXuWJGqw25T5HS8OHKd7MI");'></div>
+<div class="flex flex-1 flex-col gap-1 items-end">
+<p class="text-text-color/80 dark:text-background-light/80 text-sm font-semibold">David Lee</p>
+<p class="text-base font-normal flex max-w-md rounded-lg px-4 py-3 bg-primary/30 dark:bg-primary/20 text-text-color dark:text-background-light">Hi John, I'm sorry to hear that. Could you please provide me with your order number so I can investigate?</p>
+</div>
+</div>
+</div>
+<div class="mt-auto pt-4 border-t border-secondary dark:border-secondary/20">
+<div class="relative">
+<textarea class="form-textarea w-full rounded-lg border-secondary/50 dark:border-secondary/30 bg-background-light dark:bg-background-dark/60 text-text-color dark:text-background-light placeholder-text-color/50 dark:placeholder-background-light/50 focus:ring-primary focus:border-primary" placeholder="Type your reply here..." rows="3"></textarea>
+<div class="absolute bottom-2 right-2 flex items-center gap-2">
+<button class="text-text-color/60 dark:text-background-light/60 hover:text-primary"><span class="material-symbols-outlined">sentiment_satisfied</span></button>
+<button class="text-text-color/60 dark:text-background-light/60 hover:text-primary"><span class="material-symbols-outlined">attach_file</span></button>
+<button class="text-text-color/60 dark:text-background-light/60 hover:text-primary"><span class="material-symbols-outlined">style</span></button>
+<button class="bg-primary text-text-color rounded-full px-4 py-1.5 font-bold text-sm">Send</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<aside class="flex flex-col gap-4">
+<div class="p-4 rounded-lg bg-white dark:bg-background-dark/50 shadow-sm">
+<h3 class="font-bold text-lg mb-4 text-text-color dark:text-background-light">Customer Details</h3>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-16 shrink-0" data-alt="Emily Carter profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAx6OnKQ00hXtyPeHdMJEJyY1PPcUJhAndPhfITuSxYWAXp0Cto2wtSG3tf6zyx2R90gq4DUhncvTc_NtWLQr-uad14TisKZnv1sZdDFw_91sxGk2u82vCJzX00U8uEW36sIQLaT0iA2wxRRcvuMpn5fWpkucUzR1Q9oodzjLYFnzCVRBeUG5rSAP83TyCstSS6nfiTZ7JkIIVUSVnMJx2-aU0ETgFkmC_CBjw-csa1fkeTmo0jLfRaEcsUlhPgNjfLxyoVywMqWwo");'></div>
+<div>
+<h4 class="font-bold text-text-color dark:text-background-light">Emily Carter</h4>
+<p class="text-sm text-text-color/70 dark:text-background-light/70">emily.c@example.com</p>
+<p class="text-sm text-text-color/70 dark:text-background-light/70">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-secondary dark:border-secondary/20">
+<h5 class="font-semibold text-text-color dark:text-background-light mb-2">Recent Orders</h5>
+<ul class="text-sm text-text-color/80 dark:text-background-light/80 space-y-1">
+<li>#ORD-55432 - Shipped</li>
+<li>#ORD-55109 - Delivered</li>
+</ul>
+</div>
+</div>
+<div class="p-4 rounded-lg bg-white dark:bg-background-dark/50 shadow-sm">
+<h3 class="font-bold text-lg mb-4 text-text-color dark:text-background-light">Internal Notes</h3>
+<div class="space-y-3 max-h-48 overflow-y-auto pr-2">
+<div class="text-xs p-3 rounded-lg bg-accent/50 dark:bg-accent/30">
+<p class="font-semibold text-text-color/80 dark:text-background-light/80">David Lee <span class="font-normal text-text-color/60 dark:text-background-light/60">- 2 hours ago</span></p>
+<p class="mt-1 text-text-color dark:text-background-light">Customer seems frustrated. Expedite and offer a discount on next purchase.</p>
+</div>
+</div>
+<textarea class="form-textarea w-full rounded-lg border-secondary/50 dark:border-secondary/30 mt-3 text-sm bg-background-light dark:bg-background-dark/60 text-text-color dark:text-background-light" placeholder="Add a note..." rows="2"></textarea>
+</div>
+<div class="p-4 rounded-lg bg-white dark:bg-background-dark/50 shadow-sm">
+<h3 class="font-bold text-lg mb-4 text-text-color dark:text-background-light">Ticket History</h3>
+<ul class="space-y-3 text-xs text-text-color/80 dark:text-background-light/80 max-h-48 overflow-y-auto pr-2">
+<li><span class="font-semibold">Ticket created</span> by Emily Carter - 4 hours ago</li>
+<li><span class="font-semibold">Assigned</span> to David Lee - 3 hours ago</li>
+<li><span class="font-semibold">Status changed</span> to Open - 3 hours ago</li>
+</ul>
+</div>
+</aside>
+</main>
+</div>
+</div>
+</div>
+</body></html>
